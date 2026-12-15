@@ -48,10 +48,10 @@ export default function SameerOSBoot({ onComplete }: SameerOSBootProps) {
 
     // Scanner items appear sequentially
     const scannerItems = [
-      "Role detected: Software Engineer",
-      "Skills: Java • Python • React • TypeScript",
-      "Project: Helpful-Hearts-AI (Full Stack)",
-      "Internship: AXCENTRA — Java Developer",
+      "Role: Co-Founder @ Vectroplex Technologies",
+      "Stack: Java • Python • TypeScript • React • Next.js",
+      "Flagship: FinCore (Autonomous Banking Kiosk)",
+      "Experience: YugaYatra Retail • Axcentra",
       "Certs: NPTEL • Infosys • Google",
     ];
     scannerItems.forEach((item, idx) => {
@@ -150,7 +150,7 @@ export default function SameerOSBoot({ onComplete }: SameerOSBootProps) {
                   <span className="text-slate-400">MISSION:</span>
                   <span className="text-[#38BDF8] font-bold flex items-center gap-1.5">
                     <Shield className="w-3.5 h-3.5" />
-                    Software Engineer
+                    Co-Founder &amp; Builder
                   </span>
                 </div>
                 <div className="flex justify-between items-center text-sm">

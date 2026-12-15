@@ -41,9 +41,9 @@ function AnimatedCounter({ end, suffix = "" }: { end: number; suffix?: string })
 const STATS = [
   {
     label: "Projects Built",
-    value: 1,
+    value: 3,
     icon: <FolderGit2 className="w-6 h-6" />,
-    desc: "Helpful-Hearts-AI",
+    desc: "FinCore • Developer OS • Helpful-Hearts-AI",
     color: "text-purple-400",
     bg: "bg-purple-500/10",
     border: "border-purple-500/20",
@@ -58,10 +58,10 @@ const STATS = [
     border: "border-amber-500/20",
   },
   {
-    label: "Internship Experience",
-    value: 1,
+    label: "Experience & Roles",
+    value: 3,
     icon: <Briefcase className="w-6 h-6" />,
-    desc: "AXCENTRA — Java Developer",
+    desc: "Vectroplex • YugaYatra • Axcentra",
     color: "text-emerald-400",
     bg: "bg-emerald-500/10",
     border: "border-emerald-500/20",

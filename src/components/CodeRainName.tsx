@@ -134,7 +134,7 @@ export default function CodeRainName() {
                 transition={{ delay: 0.5, duration: 0.6 }}
                 className="text-slate-500 text-sm md:text-base mt-3 font-mono tracking-wide"
               >
-                {"<"} Software Engineer {"/>"}
+                {"<"} Co-Founder @ Vectroplex • Systems Builder {"/>"}
               </motion.p>
             </motion.div>
           )}

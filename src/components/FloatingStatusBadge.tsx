@@ -45,7 +45,7 @@ export default function FloatingStatusBadge() {
           </span>
 
           <span className="text-xs font-semibold text-slate-600 dark:text-slate-300 whitespace-nowrap">
-            Available for Internships & Collaborations
+            Co-Founder @ Vectroplex • Open to Collaborations
           </span>
 
           <button

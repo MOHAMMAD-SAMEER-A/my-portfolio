@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Play, Pause, RotateCcw, Volume2, VolumeX } from "lucide-react";
 
 const INTRO_TEXT =
-  "Hello, I'm Mohammad Sameer A. A Software Developer, B.Tech IT Student, and Future Full Stack Engineer. I build practical software solutions through continuous learning, real-world projects, and modern technologies.";
+  "Hello, I'm Mohammad Sameer A, Co-Founder at Vectroplex Technologies, AI and Cyber-Physical Systems Builder, and B.Tech IT undergraduate. I am currently architecting FinCore, an autonomous banking kiosk ecosystem combining multilingual voice processing, optical spectroscopy, and scalable cloud execution.";
 
 type SpeechState = "idle" | "speaking" | "paused";
 

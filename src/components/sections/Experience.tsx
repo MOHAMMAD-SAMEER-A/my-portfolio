@@ -30,44 +30,58 @@ export default function Experience() {
 
   const experiences = [
     {
-      role: "Software Engineer Intern",
-      company: "YugaYatra Retail (OPC) Private Ltd",
-      date: "June 2026 – Present",
-      location: "Remote / Bengaluru, India",
+      role: "Co-Founder",
+      company: "Vectroplex Technologies",
+      date: "Sep 2026 – Present",
+      location: "Coimbatore, Tamil Nadu, India",
       points: [
-        "Engaging in full-cycle Software Development to design and build modular, responsive web applications leveraging Cursor AI and Firebase Studio.",
-        "Executing robust Frontend Development UI adjustments using Canva assets and driving Team Collaboration via Google Workspace systems.",
-        "Managing continuous application improvement by implementing thorough local Testing protocols and system Debugging.",
-        "Strengthening technical Problem Solving, agile task ownership, and live e-commerce portal workflow operations."
+        "Co-founding and architecting FinCore, an autonomous cyber-physical banking kiosk ecosystem built to eliminate manual appraisal bottlenecks, language barriers, and branch overhead.",
+        "Engineering vernacular voice processing (Tamil, Hindi, English), optical spectroscopy workflows for instant HUID collateral authentication, and automated loan verification logic.",
+        "Leading end-to-end hardware-software system architecture, product execution, and cloud deployment."
       ],
       skills: [
-        "Software Development",
-        "Cursor AI",
-        "Firebase Studio",
-        "Frontend Development",
-        "Testing & Debugging",
-        "Team Collaboration",
-        "Problem Solving"
+        "System Architecture",
+        "Hardware Architecture",
+        "AI Voice Processing",
+        "Optical Spectroscopy",
+        "Cyber-Physical Systems",
+        "Cloud Deployment"
       ]
     },
     {
-      role: "Java Developer Intern",
-      company: "AXCENTRA",
-      date: "April 2026 – May 2026",
-      location: "Remote / Kolkata, India",
+      role: "Software Engineer Intern",
+      company: "YugaYatra Retail (OPC) Private Ltd",
+      date: "Jun 2026 – Aug 2026",
+      location: "Bengaluru, Karnataka, India",
       points: [
-        "Mastered core Java syntax and fundamental structural components under robust Object Oriented Programming (OOP) guidelines.",
-        "Handled comprehensive backend Debugging and structured unit Testing parameters for multiple foundational standalone programs.",
-        "Engineered localized data persistence logic utilizing relational principles for optimal Database Management across multi-class records applications.",
-        "Gained initial production exposure into standard software modularity, clean code documentation, and active repository management via Git."
+        "Built web applications and e-commerce seller portal features using AI-native developer workflows (Cursor AI, Firebase Studio) and modern web technologies.",
+        "Collaborated across cross-functional product and UI/UX design tasks (Canva, Google Workspace) to deliver production-ready workflows."
+      ],
+      skills: [
+        "AI-Native Prototyping",
+        "Cursor AI",
+        "Firebase Studio",
+        "Frontend Development",
+        "Canva",
+        "Google Workspace"
+      ]
+    },
+    {
+      role: "Java Web Developer Intern",
+      company: "Axcentra (Remote)",
+      date: "Apr 2026 – May 2026",
+      location: "Kolkata, West Bengal, India",
+      points: [
+        "Engineered modular Java applications applying OOP principles, encapsulation, collections, file handling, and exception handling.",
+        "Built and documented a capstone Java banking and record management system alongside structured weekly engineering deliverables."
       ],
       skills: [
         "Java",
         "OOP",
-        "Database Management",
-        "Debugging",
-        "Git",
-        "Testing & Documentation"
+        "Encapsulation",
+        "Collections & File Handling",
+        "Exception Handling",
+        "Git"
       ]
     }
   ];

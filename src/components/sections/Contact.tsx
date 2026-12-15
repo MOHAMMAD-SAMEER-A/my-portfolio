@@ -169,6 +169,8 @@ export default function Contact() {
 
                 {/* Phone Card */}
                 <InteractiveCard
+                  as="a"
+                  href="tel:+917010057785"
                   className="glass-panel p-5 rounded-2xl border border-bordercolor-light dark:border-bordercolor-dark shadow-sm hover:border-primary/20 dark:hover:border-secondary/20 transition-all flex items-center gap-4 group"
                 >
                   <div className="p-3 bg-primary/10 text-primary dark:bg-secondary/15 dark:text-secondary rounded-xl shrink-0 group-hover:scale-110 transition-transform">
@@ -179,7 +181,7 @@ export default function Contact() {
                       Phone
                     </h4>
                     <span className="text-sm font-semibold text-slate-700 dark:text-slate-200">
-                      Available on request
+                      +91 7010057785
                     </span>
                   </div>
                 </InteractiveCard>
@@ -196,7 +198,7 @@ export default function Contact() {
                       Location
                     </h4>
                     <span className="text-sm font-semibold text-slate-700 dark:text-slate-200">
-                      Madurai / Karur, Tamil Nadu, India
+                      Tamil Nadu, India (Coimbatore / Karur / Madurai)
                     </span>
                   </div>
                 </InteractiveCard>

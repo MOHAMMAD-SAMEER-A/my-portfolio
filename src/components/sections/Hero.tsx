@@ -10,7 +10,12 @@ import { OrbitRings, FloatingTechBadges } from "@/components/AnimatedBackground"
 
 const VoiceIntro = dynamic(() => import("@/components/VoiceIntro"), { ssr: false });
 
-const ROLES = ["Java Developer", "Python Programmer", "React Developer", "Software Engineer"];
+const ROLES = [
+  "Co-Founder @ Vectroplex",
+  "AI Systems Architect",
+  "Full-Stack Engineer",
+  "Java & Python Developer",
+];
 
 export default function Hero() {
   const [roleIndex, setRoleIndex] = useState(0);
@@ -87,7 +92,7 @@ export default function Hero() {
             className="mb-6 flex items-center gap-2.5 px-4.5 py-1.5 rounded-full border border-green-500/25 bg-green-500/5 text-green-600 dark:text-green-400 text-xs font-semibold tracking-wide"
           >
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-            Available for Internships & Collaborations
+            Building FinCore @ Vectroplex • Open to Collaborations
           </motion.div>
 
           {/* Name Header */}
@@ -107,7 +112,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg sm:text-xl font-semibold text-primary dark:text-secondary mb-6 font-display"
           >
-            Software Developer | B.Tech IT Student | Future Full Stack Engineer
+            Co-Founder @ Vectroplex Technologies | AI &amp; Cyber-Physical Systems Builder
           </motion.h2>
 
           {/* Typing Roles Container */}
@@ -131,7 +136,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.4 }}
             className="text-base md:text-lg text-slate-500 dark:text-slate-400 max-w-xl mb-6 leading-relaxed"
           >
-            Building practical software solutions through continuous learning, real-world projects, and modern technologies.
+            Building at the intersection of deep tech, cyber-physical hardware, and accessible finance—grounded in clean OOP architecture, scalable cloud databases, and AI-native full-stack execution.
           </motion.p>
 
           {/* Voice Introduction */}
@@ -232,12 +237,12 @@ export default function Hero() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-primary"></span>
               </span>
-              <span className="text-xs font-bold text-slate-800 dark:text-slate-200">B.Tech IT</span>
+              <span className="text-xs font-bold text-slate-800 dark:text-slate-200">Vectroplex Co-Founder</span>
             </InteractiveCard>
 
             <InteractiveCard className="absolute -top-4 -right-4 glass-panel px-4.5 py-2.5 rounded-2xl shadow-xl flex items-center gap-2 border">
-              <span className="text-base">☕</span>
-              <span className="text-xs font-bold text-slate-800 dark:text-slate-200">Java & React</span>
+              <span className="text-base">⚡</span>
+              <span className="text-xs font-bold text-slate-800 dark:text-slate-200">AI &amp; Systems</span>
             </InteractiveCard>
 
           </motion.div>

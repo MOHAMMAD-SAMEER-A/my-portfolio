@@ -19,24 +19,24 @@ export default function Education() {
     {
       institution: "V.S.B. Engineering College",
       degree: "Bachelor of Technology in Information Technology",
-      grade: "8.19 CGPA (1st semester)",
-      duration: "August 2025 - May 2029",
+      grade: "CGPA: 7.74 (2nd Sem)",
+      duration: "Aug 2025 – May 2029",
       location: "Karur, Tamil Nadu, India",
-      details: "Focusing on core computer science subjects, algorithms, data structures, and database systems."
+      details: "Focusing on core computer science subjects, object-oriented architecture, algorithms, data structures, and database systems."
     },
     {
       institution: "The TVS School",
-      degree: "Class XII (Standard), Computer Science Group",
+      degree: "Class XII, Computer Science Group",
       grade: "79.5%",
-      duration: "June 2023 - March 2025",
+      duration: "Jun 2023 – Mar 2025",
       location: "Madurai, Tamil Nadu, India",
       details: "Curriculum focused on Mathematics, Physics, Chemistry, and Computer Science."
     },
     {
       institution: "Little Diamonds Matriculation High School",
-      degree: "Class X (Standard)",
+      degree: "Class X",
       grade: "85.4%",
-      duration: "June 2022 - April 2023",
+      duration: "Jun 2022 – Apr 2023",
       location: "Madurai, Tamil Nadu, India",
       details: "General curriculum with high proficiency in Science, Mathematics, and Social Sciences."
     }

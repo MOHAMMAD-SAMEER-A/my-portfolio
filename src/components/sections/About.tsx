@@ -74,13 +74,13 @@ export default function About() {
             </h3>
             <div className="space-y-5 text-slate-600 dark:text-slate-300 leading-relaxed text-base">
               <p>
-                I am a dedicated <strong>Information Technology</strong> student currently pursuing my Bachelor of Technology (B.Tech) degree at <strong>V.S.B. Engineering College</strong>. My journey into software development is driven by a passion for solving real-world challenges through clean, high-performance code and practical engineering design.
+                I am the <strong>Co-Founder at Vectroplex Technologies</strong> and a <strong>B.Tech Information Technology (&rsquo;29)</strong> undergraduate at <strong>V.S.B. Engineering College</strong>, building at the intersection of deep tech, cyber-physical hardware, and accessible finance.
               </p>
               <p>
-                Having worked as a <strong>Software Engineer Intern at YugaYatra Retail</strong> and a <strong>Java Developer Intern at AXCENTRA</strong>, I have solidified my frontend and backend engineering foundations, object-oriented concepts, and project structure methodologies. Outside my academic coursework, I actively explore full-stack development, database schema optimization, and AI tool integration.
+                Currently, I am architecting <strong>FinCore</strong>—an autonomous banking kiosk ecosystem combining vernacular Tamil, Hindi, and English voice processing, optical spectroscopy for instant collateral authentication (HUID), and automated loan verification.
               </p>
               <p>
-                I possess a strong growth mindset and believe that consistency compounds into excellence. My coding philosophy revolves around building scalable, type-safe, and highly accessible user interfaces, continuously writing tests, and documenting software behaviors to ensure maintainable software lifecycles.
+                Prior to Vectroplex, I completed software engineering and Java web development internships at <strong>YugaYatra Retail (OPC) Private Ltd</strong> and <strong>Axcentra</strong>. My engineering approach is grounded in clean OOP architecture, scalable cloud databases, and rapid AI-native full-stack execution.
               </p>
             </div>
           </div>
@@ -96,13 +96,13 @@ export default function About() {
               </div>
               <div>
                 <div className="text-3xl md:text-4xl font-extrabold font-display mb-1 text-slate-800 dark:text-white">
-                  <CountUp end={8.19} decimals={2} />
+                  <CountUp end={7.74} decimals={2} />
                 </div>
                 <div className="text-sm font-semibold text-slate-500 dark:text-slate-400">
                   B.Tech CGPA
                 </div>
                 <div className="text-xs text-slate-400 dark:text-slate-500 mt-1">
-                  1st Semester Progress
+                  2nd Semester Progress
                 </div>
               </div>
             </InteractiveCard>
@@ -121,7 +121,7 @@ export default function About() {
                   Internships Completed
                 </div>
                 <div className="text-xs text-slate-400 dark:text-slate-500 mt-1">
-                  YugaYatra Retail & AXCENTRA
+                  YugaYatra Retail &amp; Axcentra
                 </div>
               </div>
             </InteractiveCard>

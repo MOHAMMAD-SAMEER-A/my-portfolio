@@ -11,13 +11,13 @@ type Message = {
 };
 
 const KNOWLEDGE_BASE = {
-  about: "Mohammad Sameer A is a Software Developer and B.Tech IT student at V.S.B. Engineering College (Graduating 2029). He has an 8.19 CGPA in his first semester and is passionate about building practical software solutions.",
-  skills: "His core skills include Java, Python, JavaScript, React, Node.js, HTML/CSS, MySQL, and tools like Git, VS Code, and GCP.",
-  experience: "He recently worked as a Java Developer Intern at AXCENTRA (April - May 2026), where he applied Java fundamentals, OOP, and completed a capstone project.",
-  projects: "His featured project is 'Helpful-Hearts-AI', a Smart Community Help Hub built with React, TypeScript, Tailwind CSS, and Supabase (PLpgSQL).",
-  education: "He is pursuing a B.Tech in IT at V.S.B. Engineering College. He previously studied at The TVS School (Class XII) and Little Diamonds Matriculation High School (Class X).",
-  certifications: "He holds certifications in OOP (NPTEL), Python Foundation (Infosys Springboard), and is a Gemini Certified Student (Google for Education).",
-  contact: "You can reach him at amdsameer92it@gmail.com or connect on LinkedIn and GitHub.",
+  about: "Mohammad Sameer A is the Co-Founder at Vectroplex Technologies, an AI & Cyber-Physical Systems Builder, and a B.Tech IT ('29) undergraduate at V.S.B. Engineering College (7.74 CGPA as of 2nd Sem). He is architecting FinCore, an autonomous banking kiosk ecosystem.",
+  skills: "His stack spans System & Hardware Architecture, OOP, AI-Native Prototyping, Java, Python, TypeScript, JavaScript, C, SQL/PLpgSQL, React, Next.js, Node.js, Flask, Vite, Tailwind CSS, shadcn-ui, Supabase, Firebase, MySQL, GCP, Cursor AI, pandas, NumPy, and Matplotlib.",
+  experience: "He is Co-Founder at Vectroplex Technologies (Sep 2026 – Present, Coimbatore), and previously interned as a Software Engineer Intern at YugaYatra Retail (Jun – Aug 2026, Bengaluru) and Java Web Developer Intern at Axcentra (Apr – May 2026, Kolkata).",
+  projects: "His flagship project is FinCore (Autonomous Banking Kiosk Ecosystem with multilingual vernacular voice AI, HUID optical spectroscopy, and automated underwriting), alongside his Developer OS & Interactive Portfolio (Next.js, React, EmailJS) and Helpful-Hearts-AI (React, Supabase).",
+  education: "He is pursuing a B.Tech in Information Technology at V.S.B. Engineering College (7.74 CGPA, 2nd Sem; 2025–2029). Earlier, he completed Class XII (79.5%) at The TVS School and Class X (85.4%) at Little Diamonds Matriculation High School.",
+  certifications: "He holds Fundamentals of OOP (NPTEL, Jan–Apr 2026), Python Foundation Certification (Infosys Springboard, Mar 2026), and Gemini Certified Student (Google for Education, Jan 2026).",
+  contact: "You can reach him at amdsameer92it@gmail.com or +91 7010057785, or connect via LinkedIn and GitHub.",
 };
 
 const QUICK_ACTIONS = [
@@ -70,15 +70,15 @@ export default function JarvisAssistant() {
         response = KNOWLEDGE_BASE.about;
       } else if (lower.includes("skill") || lower.includes("tech") || lower.includes("stack") || lower.includes("language")) {
         response = KNOWLEDGE_BASE.skills;
-      } else if (lower.includes("experience") || lower.includes("intern") || lower.includes("work")) {
+      } else if (lower.includes("experience") || lower.includes("intern") || lower.includes("work") || lower.includes("vectroplex") || lower.includes("founder") || lower.includes("yugayatra") || lower.includes("axcentra")) {
         response = KNOWLEDGE_BASE.experience;
-      } else if (lower.includes("project") || lower.includes("helpful") || lower.includes("build")) {
+      } else if (lower.includes("project") || lower.includes("fincore") || lower.includes("helpful") || lower.includes("build")) {
         response = KNOWLEDGE_BASE.projects;
-      } else if (lower.includes("education") || lower.includes("college") || lower.includes("study") || lower.includes("school")) {
+      } else if (lower.includes("education") || lower.includes("college") || lower.includes("study") || lower.includes("school") || lower.includes("cgpa")) {
         response = KNOWLEDGE_BASE.education;
       } else if (lower.includes("cert") || lower.includes("nptel") || lower.includes("infosys") || lower.includes("google")) {
         response = KNOWLEDGE_BASE.certifications;
-      } else if (lower.includes("contact") || lower.includes("email") || lower.includes("hire") || lower.includes("reach")) {
+      } else if (lower.includes("contact") || lower.includes("email") || lower.includes("phone") || lower.includes("hire") || lower.includes("reach")) {
         response = KNOWLEDGE_BASE.contact;
       }
 
