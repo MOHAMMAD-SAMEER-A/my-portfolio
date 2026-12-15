@@ -13,10 +13,10 @@ type Message = {
 const KNOWLEDGE_BASE = {
   about: "Mohammad Sameer A is the Co-Founder at Vectroplex Technologies, an AI & Cyber-Physical Systems Builder, and a B.Tech IT ('29) undergraduate at V.S.B. Engineering College (7.74 CGPA as of 2nd Sem). He is architecting FinCore, an autonomous banking kiosk ecosystem.",
   skills: "His stack spans System & Hardware Architecture, OOP, AI-Native Prototyping, Java, Python, TypeScript, JavaScript, C, SQL/PLpgSQL, React, Next.js, Node.js, Flask, Vite, Tailwind CSS, shadcn-ui, Supabase, Firebase, MySQL, GCP, Cursor AI, pandas, NumPy, and Matplotlib.",
-  experience: "He is Co-Founder at Vectroplex Technologies (Sep 2026 – Present, Coimbatore), and previously interned as a Software Engineer Intern at YugaYatra Retail (Jun – Aug 2026, Bengaluru) and Java Web Developer Intern at Axcentra (Apr – May 2026, Kolkata).",
-  projects: "His flagship project is FinCore (Autonomous Banking Kiosk Ecosystem with multilingual vernacular voice AI, HUID optical spectroscopy, and automated underwriting), alongside his Developer OS & Interactive Portfolio (Next.js, React, EmailJS) and Helpful-Hearts-AI (React, Supabase).",
+  experience: "He is Co-Founder at Vectroplex Technologies (Sep 2026 – Present, Coimbatore — https://vectroplex-technologies.onrender.com/), and previously interned as a Software Engineer Intern at YugaYatra Retail (Jun – Aug 2026, Bengaluru) and Java Web Developer Intern at Axcentra (Apr – May 2026, Kolkata).",
+  projects: "His featured projects include FinCore (Autonomous Banking Kiosk Ecosystem — nhbs-banking-interface), Ultra_Feed / TitanPulse (Black & White Executive Tech & Startup Intelligence Terminal with 5-stage ETL, pgvector clustering & Supabase Realtime), and Clarix (AI Client-to-Team Alignment & Meeting Intelligence Platform powered by Gemini 2.5 Flash).",
   education: "He is pursuing a B.Tech in Information Technology at V.S.B. Engineering College (7.74 CGPA, 2nd Sem; 2025–2029). Earlier, he completed Class XII (79.5%) at The TVS School and Class X (85.4%) at Little Diamonds Matriculation High School.",
-  certifications: "He holds Fundamentals of OOP (NPTEL, Jan–Apr 2026), Python Foundation Certification (Infosys Springboard, Mar 2026), and Gemini Certified Student (Google for Education, Jan 2026).",
+  certifications: "He holds AWS Cloud Practitioner Essentials (AWS, Dec 2026), Fundamentals of OOP (NPTEL, Jan–Apr 2026), Python Foundation Certification (Infosys Springboard, Mar 2026), and Gemini Certified Student (Google for Education, Jan 2026).",
   contact: "You can reach him at amdsameer92it@gmail.com or +91 7010057785, or connect via LinkedIn and GitHub.",
 };
 
@@ -72,11 +72,11 @@ export default function JarvisAssistant() {
         response = KNOWLEDGE_BASE.skills;
       } else if (lower.includes("experience") || lower.includes("intern") || lower.includes("work") || lower.includes("vectroplex") || lower.includes("founder") || lower.includes("yugayatra") || lower.includes("axcentra")) {
         response = KNOWLEDGE_BASE.experience;
-      } else if (lower.includes("project") || lower.includes("fincore") || lower.includes("helpful") || lower.includes("build")) {
+      } else if (lower.includes("project") || lower.includes("fincore") || lower.includes("nhbs") || lower.includes("ultra") || lower.includes("titan") || lower.includes("clarix") || lower.includes("build")) {
         response = KNOWLEDGE_BASE.projects;
       } else if (lower.includes("education") || lower.includes("college") || lower.includes("study") || lower.includes("school") || lower.includes("cgpa")) {
         response = KNOWLEDGE_BASE.education;
-      } else if (lower.includes("cert") || lower.includes("nptel") || lower.includes("infosys") || lower.includes("google")) {
+      } else if (lower.includes("cert") || lower.includes("aws") || lower.includes("cloud practitioner") || lower.includes("nptel") || lower.includes("infosys") || lower.includes("google")) {
         response = KNOWLEDGE_BASE.certifications;
       } else if (lower.includes("contact") || lower.includes("email") || lower.includes("phone") || lower.includes("hire") || lower.includes("reach")) {
         response = KNOWLEDGE_BASE.contact;

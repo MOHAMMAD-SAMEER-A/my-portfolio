@@ -3,7 +3,7 @@
 import React, { useRef, useCallback } from "react";
 import SectionWrapper from "@/components/SectionWrapper";
 import InteractiveCard from "@/components/InteractiveCard";
-import { FolderGit2, Github, ExternalLink, ShieldCheck, Mic, Cpu, Sparkles, Terminal, Layers } from "lucide-react";
+import { FolderGit2, Github, ExternalLink, ShieldCheck, Mic, Cpu, Sparkles, Radio, GitCompareArrows } from "lucide-react";
 
 export default function Projects() {
   const cardRef = useRef<HTMLDivElement>(null);
@@ -37,39 +37,39 @@ export default function Projects() {
 
   const secondaryProjects = [
     {
-      title: "Developer OS & Interactive Portfolio",
-      badge: "2026 • Live Site",
-      icon: <Terminal className="w-5 h-5 text-primary dark:text-secondary" />,
-      desc: "Built and deployed an interactive Mission Control developer portfolio featuring recruiter scanner mode, AI voice intro, career journey map, and an ATS resume analyzer.",
-      stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "EmailJS", "Vercel"],
+      title: "Ultra_Feed (TitanPulse)",
+      badge: "Intelligence Terminal • Live",
+      icon: <Radio className="w-5 h-5 text-primary dark:text-secondary" />,
+      desc: "Executive Tech & Startup Intelligence Terminal tracking breaking CEO launches, AI model releases, and live startup valuations across India Tech Hubs and Global Labs. Built with a 5-stage multi-source ETL pipeline, pgvector cosine clustering, Gemini 2.5 Flash Founder TL;DR extraction, and Supabase Realtime / SSE streaming.",
+      stack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS v4", "Framer Motion", "Supabase + pgvector", "Gemini 2.5 Flash"],
       links: [
         {
-          label: "GitHub Profile",
-          href: "https://github.com/MOHAMMAD-SAMEER-A",
+          label: "View GitHub Source",
+          href: "https://github.com/MOHAMMAD-SAMEER-A/ultra_feed",
           primary: true,
         },
         {
-          label: "Try ATS Analyzer",
-          href: "#resume-analyzer",
+          label: "Live Demo",
+          href: "https://ultra-feed.netlify.app/",
           primary: false,
         }
       ]
     },
     {
-      title: "Helpful-Hearts-AI",
-      badge: "Full-Stack Web App",
-      icon: <Layers className="w-5 h-5 text-primary dark:text-secondary" />,
-      desc: "Smart Community Help Hub designed to connect people and facilitate peer-to-peer assistance through a modern, real-time digital platform backed by Supabase and PL/pgSQL.",
-      stack: ["React", "Vite", "TypeScript", "Tailwind CSS", "Supabase", "PLpgSQL", "shadcn/ui"],
+      title: "Clarix — Client-to-Team Alignment Platform",
+      badge: "AI Meeting Engine • Live",
+      icon: <GitCompareArrows className="w-5 h-5 text-primary dark:text-secondary" />,
+      desc: "AI meeting intelligence platform solving information loss across Google Meet, Zoom, and Microsoft Teams with three role-based views: Client-to-Execution Brief + Ambiguity Radar, Host Alignment Audit (Alignment Score & conflict detection), and 50%→100% Instant Catch-Up with [MM:SS] cited Q&A.",
+      stack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS v4", "Gemini 2.5 Flash", "Recharts", "next-themes"],
       links: [
         {
           label: "View GitHub Source",
-          href: "https://github.com/MOHAMMAD-SAMEER-A/Helpful-Hearts-AI",
+          href: "https://github.com/MOHAMMAD-SAMEER-A/clarix",
           primary: true,
         },
         {
-          label: "Project Details",
-          href: "https://github.com/MOHAMMAD-SAMEER-A/Helpful-Hearts-AI#readme",
+          label: "Live Demo",
+          href: "https://clarix-6oa5.onrender.com/",
           primary: false,
         }
       ]
@@ -173,18 +173,22 @@ export default function Projects() {
               {/* Action Buttons */}
               <div className="flex flex-wrap gap-4 pt-4">
                 <a
-                  href="#experience"
+                  href="https://github.com/MOHAMMAD-SAMEER-A/nhbs-banking-interface"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="magnetic-btn flex items-center gap-2 px-6 py-3 bg-slate-900 dark:bg-white text-white dark:text-slate-900 hover:opacity-90 rounded-xl font-semibold shadow-md text-sm transition-all"
                 >
-                  <Cpu className="h-4 w-4" />
-                  Vectroplex Role Details
+                  <Github className="h-4 w-4" />
+                  View GitHub Source
                 </a>
                 <a
-                  href="#contact"
+                  href="https://nhbs-banking-interface.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="magnetic-btn flex items-center gap-2 px-6 py-3 border border-bordercolor-light dark:border-bordercolor-dark hover:bg-slate-50 dark:hover:bg-slate-800 rounded-xl font-semibold text-sm transition-colors"
                 >
                   <ExternalLink className="h-4 w-4" />
-                  Collaborate / Inquire
+                  Live Interface
                 </a>
               </div>
 

@@ -16,6 +16,12 @@ interface CertificationItem {
 export default function Certifications() {
   const certs: CertificationItem[] = [
     {
+      title: "AWS Cloud Practitioner Essentials",
+      issuer: "Amazon Web Services (AWS)",
+      date: "December 2026",
+      details: "Foundational cloud credentials covering AWS core compute, storage, networking, cloud security, shared responsibility, and pricing models.",
+    },
+    {
       title: "Fundamentals of Object Oriented Programming",
       issuer: "NPTEL",
       date: "Jan - Apr 2026 (12 Weeks Course)",
@@ -51,7 +57,7 @@ export default function Certifications() {
         </div>
 
         {/* Certifications Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {certs.map((cert, idx) => (
             <InteractiveCard
               key={idx}

@@ -4,7 +4,7 @@ import React, { useRef, useState, useEffect } from "react";
 import SectionWrapper from "@/components/SectionWrapper";
 import InteractiveCard from "@/components/InteractiveCard";
 import { motion } from "framer-motion";
-import { Briefcase, Calendar, MapPin, CheckCircle2 } from "lucide-react";
+import { Briefcase, Calendar, MapPin, CheckCircle2, Globe, Github } from "lucide-react";
 
 export default function Experience() {
   const timelineRef = useRef<HTMLDivElement>(null);
@@ -34,6 +34,8 @@ export default function Experience() {
       company: "Vectroplex Technologies",
       date: "Sep 2026 – Present",
       location: "Coimbatore, Tamil Nadu, India",
+      websiteUrl: "https://vectroplex-technologies.onrender.com/",
+      repoUrl: "https://github.com/MOHAMMAD-SAMEER-A/vectroplex-technologies",
       points: [
         "Co-founding and architecting FinCore, an autonomous cyber-physical banking kiosk ecosystem built to eliminate manual appraisal bottlenecks, language barriers, and branch overhead.",
         "Engineering vernacular voice processing (Tamil, Hindi, English), optical spectroscopy workflows for instant HUID collateral authentication, and automated loan verification logic.",
@@ -204,6 +206,34 @@ export default function Experience() {
                       ))}
                     </div>
                   </div>
+
+                  {/* Optional Venture / Company Links */}
+                  {(exp.websiteUrl || exp.repoUrl) && (
+                    <div className="mt-6 pt-5 border-t border-bordercolor-light dark:border-bordercolor-dark flex flex-wrap gap-3">
+                      {exp.websiteUrl && (
+                        <a
+                          href={exp.websiteUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="magnetic-btn inline-flex items-center gap-2 px-4 py-2 bg-primary text-white hover:bg-primary-dark rounded-xl text-xs font-semibold shadow-sm transition-all"
+                        >
+                          <Globe className="h-3.5 w-3.5" />
+                          Company Website
+                        </a>
+                      )}
+                      {exp.repoUrl && (
+                        <a
+                          href={exp.repoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="magnetic-btn inline-flex items-center gap-2 px-4 py-2 bg-slate-900 dark:bg-white text-white dark:text-slate-900 hover:opacity-90 rounded-xl text-xs font-semibold shadow-sm transition-all"
+                        >
+                          <Github className="h-3.5 w-3.5" />
+                          GitHub Repository
+                        </a>
+                      )}
+                    </div>
+                  )}
 
                   </InteractiveCard>
                 </motion.div>
