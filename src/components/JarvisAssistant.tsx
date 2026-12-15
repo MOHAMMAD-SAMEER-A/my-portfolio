@@ -16,7 +16,7 @@ const KNOWLEDGE_BASE = {
   experience: "He is Co-Founder at Vectroplex Technologies (Sep 2026 – Present, Coimbatore — https://vectroplex-technologies.onrender.com/), and previously interned as a Software Engineer Intern at YugaYatra Retail (Jun – Aug 2026, Bengaluru) and Java Web Developer Intern at Axcentra (Apr – May 2026, Kolkata).",
   projects: "His featured projects include FinCore (Autonomous Banking Kiosk Ecosystem — nhbs-banking-interface), Ultra_Feed / TitanPulse (Black & White Executive Tech & Startup Intelligence Terminal with 5-stage ETL, pgvector clustering & Supabase Realtime), and Clarix (AI Client-to-Team Alignment & Meeting Intelligence Platform powered by Gemini 2.5 Flash).",
   education: "He is pursuing a B.Tech in Information Technology at V.S.B. Engineering College (7.74 CGPA, 2nd Sem; 2025–2029). Earlier, he completed Class XII (79.5%) at The TVS School and Class X (85.4%) at Little Diamonds Matriculation High School.",
-  certifications: "He holds AWS Cloud Practitioner Essentials (AWS, Dec 2026), Fundamentals of OOP (NPTEL, Jan–Apr 2026), Python Foundation Certification (Infosys Springboard, Mar 2026), and Gemini Certified Student (Google for Education, Jan 2026).",
+  certifications: "He holds AWS Cloud Practitioner Essentials (AWS, Dec 9, 2026), Elite Fundamentals of OOP (NPTEL / IIT Roorkee, Jan–Apr 2026, 61%), and Python Foundation Certification (Infosys Springboard, Mar 6, 2026).",
   contact: "You can reach him at amdsameer92it@gmail.com or +91 7010057785, or connect via LinkedIn and GitHub.",
 };
 
@@ -76,7 +76,7 @@ export default function JarvisAssistant() {
         response = KNOWLEDGE_BASE.projects;
       } else if (lower.includes("education") || lower.includes("college") || lower.includes("study") || lower.includes("school") || lower.includes("cgpa")) {
         response = KNOWLEDGE_BASE.education;
-      } else if (lower.includes("cert") || lower.includes("aws") || lower.includes("cloud practitioner") || lower.includes("nptel") || lower.includes("infosys") || lower.includes("google")) {
+      } else if (lower.includes("cert") || lower.includes("aws") || lower.includes("cloud practitioner") || lower.includes("nptel") || lower.includes("infosys")) {
         response = KNOWLEDGE_BASE.certifications;
       } else if (lower.includes("contact") || lower.includes("email") || lower.includes("phone") || lower.includes("hire") || lower.includes("reach")) {
         response = KNOWLEDGE_BASE.contact;

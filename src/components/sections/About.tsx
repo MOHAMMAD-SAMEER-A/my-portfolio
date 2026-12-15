@@ -134,13 +134,13 @@ export default function About() {
               </div>
               <div>
                 <div className="text-3xl md:text-4xl font-extrabold font-display mb-1 text-slate-800 dark:text-white">
-                  <CountUp end={4} />
+                  <CountUp end={3} />
                 </div>
                 <div className="text-sm font-semibold text-slate-500 dark:text-slate-400">
                   Technical Certs
                 </div>
                 <div className="text-xs text-slate-400 dark:text-slate-500 mt-1">
-                  AWS, NPTEL, Google &amp; Infosys
+                  AWS, NPTEL &amp; Infosys
                 </div>
               </div>
             </InteractiveCard>

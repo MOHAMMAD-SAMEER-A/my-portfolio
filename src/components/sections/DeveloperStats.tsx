@@ -50,9 +50,9 @@ const STATS = [
   },
   {
     label: "Certifications",
-    value: 4,
+    value: 3,
     icon: <Award className="w-6 h-6" />,
-    desc: "AWS • NPTEL • Infosys • Google",
+    desc: "AWS • NPTEL • Infosys",
     color: "text-amber-400",
     bg: "bg-amber-500/10",
     border: "border-amber-500/20",

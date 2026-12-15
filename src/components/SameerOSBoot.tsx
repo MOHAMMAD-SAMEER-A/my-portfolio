@@ -52,7 +52,7 @@ export default function SameerOSBoot({ onComplete }: SameerOSBootProps) {
       "Stack: Java • Python • TypeScript • React • Next.js",
       "Flagship: FinCore (Autonomous Banking Kiosk)",
       "Experience: YugaYatra Retail • Axcentra",
-      "Certs: AWS • NPTEL • Infosys • Google",
+      "Certs: AWS • NPTEL • Infosys",
     ];
     scannerItems.forEach((item, idx) => {
       timers.push(setTimeout(() => {
